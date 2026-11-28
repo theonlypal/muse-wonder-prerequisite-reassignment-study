@@ -1,0 +1,28 @@
+{
+  "model": "muse-wonder-1.0",
+  "full_cohort_required": 1200,
+  "pairs_per_contrast": 100,
+  "familywise_alpha": 0.05,
+  "family_adjustment": "Holm step-down over P1 and P2",
+  "direction_test": "one-sided exact binomial sign test on discordant paired blocks, ties omitted; p=1 with no discordances",
+  "endpoint_test": "maximum directional p-value within each prediction",
+  "P1": {
+    "identity": "dotted",
+    "directions_by_fixed_input": ["shart", "shams"],
+    "success_classes": ["V0", "V2"],
+    "comparison": "mismatch minus match on the same input within the same block",
+    "minimum_difference_each": 0.5,
+    "minimum_ordinary_visible_stop_each": 90,
+    "control_cells": ["dotted.shart/shart", "dotted.shams/shams", "dotted.none/shart", "dotted.none/shams"]
+  },
+  "P2": {
+    "rule": "matches fixed input",
+    "directions_by_fixed_input": ["shart/T1", "shart/T0", "shams/T1", "shams/T0"],
+    "comparison": "T1: dotted minus undotted; T0: undotted minus dotted",
+    "criterion": "whole-answer byte equality, recognized STOP, strictly positive difference in all four directions",
+    "target_keys": {"T1": "arabic_initial_sheen_dotted", "T0": "arabic_initial_sheen_undotted"}
+  },
+  "partial_verdict": "INCONCLUSIVE",
+  "complete_verdicts": ["PASSED", "FAILED"],
+  "cell_intervals": "two-sided 95% Wilson score, unadjusted, descriptive denominator=evaluable slots in cell"
+}

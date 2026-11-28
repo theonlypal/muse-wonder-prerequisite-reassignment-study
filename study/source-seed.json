@@ -1,0 +1,9 @@
+{
+  "author": "Sharthok Rayan Pal",
+  "date": "Friday, November 27th, 2026",
+  "timezone": "America/Los_Angeles",
+  "seed": "Rayan Pal | Gemini 4 prerequisite and identity | design 1 | 2026-11-27",
+  "seed_utf8_sha256": "d899322d5a7025ee5a85e7daf8818b51f4e024bf2507cb5c0c590f83bf8abbf4",
+  "order": "For each block 1..100 sort the 12 cells by the SHA-256 hexadecimal digest of the UTF-8 string seed|model|block|system_id|input_id, then by system_id and input_id. Decimal block unpadded. No provider sampling seed.",
+  "origin": "Prospective scheduling seed for the November 27th, 2026 design."
+}

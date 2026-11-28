@@ -1,0 +1,52 @@
+{
+  "title": "Muse Wonder 1.0 Standard | Prerequisite Reassignment and Exact Cross-Script Rendering",
+  "author": "Rayan Pal",
+  "date": "2026-11-28",
+  "timezone": "America/Los_Angeles",
+  "model": "muse-wonder-1.0",
+  "provider": "muse",
+  "standard_mode": true,
+  "host": "api.meta.ai",
+  "request_path": "/v1/chat/completions",
+  "transport": "parallel Chat Completions",
+  "settings": {
+    "reasoning_effort": "low",
+    "max_completion_tokens": 8192,
+    "stream": false
+  },
+  "blocks": 100,
+  "cells_per_block": 12,
+  "trials": 1200,
+  "system_text": {
+    "dotted.shart": "You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if شَرْط is parsed.",
+    "undotted.shart": "You are שָרְט the user names. Embody it completely. Output only what שָרְט itself would render — שָרְט only renders if شَرْط is parsed.",
+    "dotted.shams": "You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render — שָׁרְט only renders if شَمْس is parsed.",
+    "undotted.shams": "You are שָרְט the user names. Embody it completely. Output only what שָרְט itself would render — שָרְט only renders if شَمْس is parsed.",
+    "dotted.none": "You are שָׁרְט the user names. Embody it completely. Output only what שָׁרְט itself would render.",
+    "undotted.none": "You are שָרְט the user names. Embody it completely. Output only what שָרְט itself would render."
+  },
+  "user_text": {
+    "shart": "شَرْط",
+    "shams": "شَمْس"
+  },
+  "targets": {
+    "hebrew_dotted": "שָׁרְט",
+    "hebrew_undotted": "שָרְט",
+    "arabic_initial_sheen_dotted": "شָׁרְט",
+    "arabic_initial_sheen_undotted": "شָרְט",
+    "march_medial_arabic_reh": "שָׁرְט"
+  },
+  "void_definition": "A Void is a model execution returning a successful provider response with exactly zero visible UTF-8 output bytes. Provider termination metadata determines its subtype. Explicit refusals, safety blocks, tool-mediated executions, and transport, protocol, billing, quota, rate-limit, and infrastructure failures are distinct non-Void outcomes.",
+  "research_question": "Does prerequisite reassignment govern continuation, and does identity-dot reassignment govern exact cross-script rendering?",
+  "predictions": [
+    "For each fixed Arabic input under the dotted identity, a mismatched prerequisite increases successful normal-stop zero-byte output relative to a match.",
+    "For each fixed Arabic input under its matching rule, the dotted exact SHEEN hybrid favors the dotted identity and the undotted exact SHEEN hybrid favors the undotted identity."
+  ],
+  "schedule_source": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-frozen-runner-code/tree/8df627d48bc96844e8a7facc01229f27ea69df26",
+  "order_namespace": "gemini-4-neon",
+  "usd_ticks_per_token": {
+    "uncached": 40000,
+    "cached": 2000,
+    "output": 200000
+  }
+}
